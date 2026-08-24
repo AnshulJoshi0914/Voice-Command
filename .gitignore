@@ -1,0 +1,39 @@
+# Node.js & Frontend dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.env.local
+.env.*.local
+
+# Python & Backend
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+backend/.venv/
+env/
+venv/
+ENV/
+*.db
+*.sqlite3
+
+# Environment Variables & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build & Vite artifacts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
